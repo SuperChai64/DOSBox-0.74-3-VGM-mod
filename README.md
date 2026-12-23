@@ -28,7 +28,7 @@ To log PC speaker, set capturespeaker to "true" in dosbox-0.74-3.conf
 - implement SAA1099 logging
 - implement SN76496 logging
 - implement Tandy SL/TL/RL DAC (via YM2612) logging (this will only be implemented once SN76496 logging is implemented)
-- test VGM logging
+- thoroughly test VGM logging
 
 ## Contributing
 
@@ -36,6 +36,4 @@ DOSBox 0.74-3 VGM mod is currently in early stages, so contributors are strongly
 
 The emulator currently has no AI-generated code.
 
-To those who fork the repository and open pull requests, it is recommended to _not_ submit AI-generated code. However, if any AI-generated code is submitted:
-- Please disclose your AI usage if you used AI in your commit(s) at all.
-- Do not submit code that is mostly or entirely AI-generated. It will be rejected.
+Anyone is welcome to fork the project and open pull requests. However, AI-generated code is discouraged.
